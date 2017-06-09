@@ -1,4 +1,3 @@
-# Welcome to the TicTacToe-Unbeatable-Game wiki!
 In the first year engineering , we have a subject - Structured Programming Approach in C.
 During the lectures and practical sessions , I used to be very bored. Thats when I came up with the idea to start a project to learn C. Hence this.
 
